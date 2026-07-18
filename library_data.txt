@@ -1,0 +1,21 @@
+# SLCAS Library Data File (plain-text format)
+# Fields: type|id|title|author|year|available|accessCount|borrowCount|dueMillis|extra
+[ITEMS]
+Book|ID-A1B2C3D4|Things Fall Apart|Chinua Achebe|1958|true|12|8|-1|978-0385474542
+Book|ID-E5F6G7H8|Purple Hibiscus|Chimamanda Ngozi Adichie|2003|false|15|10|1784995200000|978-1616202415
+Book|ID-I9J0K1L2|Clean Code|Robert C. Martin|2008|false|20|14|1783699200000|978-0132350884
+Book|ID-M3N4O5P6|Introduction to Algorithms|Thomas H. Cormen|2009|true|9|5|-1|978-0262033848
+Book|ID-Q7R8S9T0|The Pragmatic Programmer|Andrew Hunt|1999|true|7|4|-1|978-0201616224
+Book|ID-U1V2W3X4|Half of a Yellow Sun|Chimamanda Ngozi Adichie|2006|true|5|3|-1|978-1400095209
+Magazine|ID-Y5Z6A7B8|National Geographic|NatGeo Society|2025|true|11|6|-1|142
+Magazine|ID-C9D0E1F2|Wired|Conde Nast|2026|false|8|7|1785600000000|58
+Magazine|ID-G3H4I5J6|The Economist|Economist Group|2026|true|6|2|-1|9432
+Journal|ID-K7L8M9N0|Journal of Computer Science|ACM|2024|true|10|4|-1|31
+Journal|ID-O1P2Q3R4|IEEE Software Engineering|IEEE|2025|false|13|9|1783267200000|47
+Journal|ID-S5T6U7V8|African Journal of Mathematics|AJM Press|2023|true|3|1|-1|12
+[USERS]
+U001|Admin User|
+U002|Afeez Bello|ID-E5F6G7H8,ID-C9D0E1F2
+U003|Ngozi Okafor|ID-I9J0K1L2
+U004|Tunde Adeyemi|ID-O1P2Q3R4
+U005|Maryam Sule|
